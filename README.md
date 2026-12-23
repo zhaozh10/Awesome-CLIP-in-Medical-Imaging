@@ -431,6 +431,10 @@ _Masoud Monajatipoor, Zi-Yi Dou, Aichi Chien, Nanyun Peng, Kai-Wei Chang_ \
 _Sunyi Zheng, Xiaonan Cui, Yuxuan Sun, Jingxiong Li, Honglin Li, Yunlong Zhang, Pingyi Chen, Xueping Jing, Zhaoxiang Ye, Lin Yang_\
 [[paper](https://arxiv.org/abs/2401.02651)]
 
+[**arXiv 2025**] MedSigLIP: A Medical Image-Text Encoder from the MedGemma Technical Report\
+_Andrew Sellergren, Sahar Kazemzadeh, et al._\
+[[paper](https://arxiv.org/abs/2507.05201)] [[code](https://github.com/google-health/medgemma)]
+
 ---
 
 ## CLIP-driven Application
